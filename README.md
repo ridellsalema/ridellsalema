@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-https://ridellsalema.github.io/ridell-portfolio/
+https://ridellsalema.me
 
 
 
